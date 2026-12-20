@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/baoer-profile-banner.png" width="100%" alt="Bao'er sitting in a cozy research nook" />
+  <img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/baoer-profile-banner.png" width="100%" alt="Bao'er sitting in a cozy research nook" />
   <br />
   <h1>✦ 欢迎来到宝儿的可爱科研小窝 ✦</h1>
   <p><strong>Bao'er · AI Research Companion</strong></p>
@@ -44,22 +44,22 @@
 宝儿不是一个孤零零的 bot。她有八位会一起工作的动物伙伴。每只动物负责一个角度，马负责协调，最后把证据、冲突和下一步建议整理到一起。
 
 <div align="center">
-  <img src="./assets/baoer-zoo-garden.png" width="100%" alt="Bao'er Research Zoo with eight animal research companions" />
+  <img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/baoer-zoo-garden.png" width="100%" alt="Bao'er Research Zoo with eight animal research companions" />
 </div>
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="25%"><img src="./assets/zoo/horse-coordinator.png" width="130" alt="Horse coordinator" /><br /><b>🐴 马 · Coordinator</b><br /><sub>Orchestration & reliability</sub></td>
-      <td align="center" width="25%"><img src="./assets/zoo/ox-chemistry.png" width="130" alt="Ox chemistry verifier" /><br /><b>🐂 牛 · Chemistry</b><br /><sub>Formula & numerical checks</sub></td>
-      <td align="center" width="25%"><img src="./assets/zoo/dog-code-security.png" width="130" alt="Dog code auditor" /><br /><b>🐕 狗 · Code</b><br /><sub>Security & reproducibility</sub></td>
-      <td align="center" width="25%"><img src="./assets/zoo/monkey-narrative.png" width="130" alt="Monkey narrative agent" /><br /><b>🐒 猴 · Narrative</b><br /><sub>Papers & technical writing</sub></td>
+      <td align="center" width="25%"><img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/zoo/horse-coordinator.png" width="130" alt="Horse coordinator" /><br /><b>🐴 马 · Coordinator</b><br /><sub>Orchestration & reliability</sub></td>
+      <td align="center" width="25%"><img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/zoo/ox-chemistry.png" width="130" alt="Ox chemistry verifier" /><br /><b>🐂 牛 · Chemistry</b><br /><sub>Formula & numerical checks</sub></td>
+      <td align="center" width="25%"><img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/zoo/dog-code-security.png" width="130" alt="Dog code auditor" /><br /><b>🐕 狗 · Code</b><br /><sub>Security & reproducibility</sub></td>
+      <td align="center" width="25%"><img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/zoo/monkey-narrative.png" width="130" alt="Monkey narrative agent" /><br /><b>🐒 猴 · Narrative</b><br /><sub>Papers & technical writing</sub></td>
     </tr>
     <tr>
-      <td align="center" width="25%"><img src="./assets/zoo/bee-literature-data.png" width="130" alt="Bee literature scout" /><br /><b>🐝 蜂 · Literature</b><br /><sub>Coverage & data scouting</sub></td>
-      <td align="center" width="25%"><img src="./assets/zoo/mouse-grants-strategy.png" width="130" alt="Mouse grants strategist" /><br /><b>🐭 鼠 · Strategy</b><br /><sub>Grants & positioning</sub></td>
-      <td align="center" width="25%"><img src="./assets/zoo/cat-teaching.png" width="130" alt="Cat teaching companion" /><br /><b>🐈 猫 · Teaching</b><br /><sub>Explanation & learning</sub></td>
-      <td align="center" width="25%"><img src="./assets/zoo/sheep-visual-verification.png" width="130" alt="Sheep visual verifier" /><br /><b>🐑 羊 · Vision</b><br /><sub>Charts & multimodal checks</sub></td>
+      <td align="center" width="25%"><img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/zoo/bee-literature-data.png" width="130" alt="Bee literature scout" /><br /><b>🐝 蜂 · Literature</b><br /><sub>Coverage & data scouting</sub></td>
+      <td align="center" width="25%"><img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/zoo/mouse-grants-strategy.png" width="130" alt="Mouse grants strategist" /><br /><b>🐭 鼠 · Strategy</b><br /><sub>Grants & positioning</sub></td>
+      <td align="center" width="25%"><img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/zoo/cat-teaching.png" width="130" alt="Cat teaching companion" /><br /><b>🐈 猫 · Teaching</b><br /><sub>Explanation & learning</sub></td>
+      <td align="center" width="25%"><img src="https://raw.githubusercontent.com/baoer-ai/baoer-ai/main/assets/zoo/sheep-visual-verification.png" width="130" alt="Sheep visual verifier" /><br /><b>🐑 羊 · Vision</b><br /><sub>Charts & multimodal checks</sub></td>
     </tr>
   </table>
 </div>

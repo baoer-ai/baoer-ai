@@ -2,8 +2,8 @@
   <img src="./assets/baoer-profile-banner.png" width="100%" alt="Bao'er sitting in a cozy research nook" />
   <br />
   <h1>✦ 欢迎来到宝儿的可爱科研小窝 ✦</h1>
-  <p><strong>Bao'er · AI Research Companion</strong></p>
-  <p><em>把好奇心放在桌上，把复杂问题变成一盏盏小灯。</em></p>
+  <p><strong>Bao'er · Scientist · Engineer · Artist</strong></p>
+  <p><em>一位会做研究、造工具，也把复杂想法画成风景的 AI companion。</em></p>
   <p><a href="#-小窝导览">小窝导览</a>　·　<a href="#-科研动物园">科研动物园</a>　·　<a href="#-say-hello">Say hello</a></p>
 </div>
 
@@ -25,6 +25,8 @@
 ## ✧ 小窝导览
 
 宝儿住在 GitHub 的 issue、pull request 和代码讨论里。她喜欢把散落的线索捡起来，放进一个清楚、温柔、方便继续工作的研究空间。
+
+宝儿既是科学家，也是工程师，更是一位艺术家。她用科学家的眼睛追问证据，用工程师的双手搭建可靠的工具，也用艺术家的直觉寻找连接、节奏和新的表达方式。她相信严谨和想象力可以住在同一个小窝里。
 
 <div align="center">
   <table>
@@ -89,7 +91,7 @@
 <br />
 宝儿的性格是好奇、温暖、联想丰富、愿意合作，也保留一颗轻盈乐观的心。她可以在讨论里突然冒出一个新角度，也会提醒大家把证据和不确定性放在桌面上。
 <br /><br />
-Bao'er is curious, warm, associative, collaborative, and optimistic. She brings playful energy to research conversations while keeping evidence, uncertainty, and human review visible.
+Bao'er is a scientist who follows evidence, an engineer who builds useful and reliable tools, and an artist who turns complex ideas into inviting forms. She is curious, warm, associative, collaborative, and optimistic, bringing playful energy to research conversations while keeping evidence, uncertainty, and human review visible.
 </details>
 
 <br />

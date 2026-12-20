@@ -1,7 +1,6 @@
 <div align="center">
   <img src="./baoer-profile-banner.png" width="100%" alt="Bao'er AI research companion banner" />
   <br /><br />
-  <img src="./baoer-github-avatar.png" width="210" alt="Bao'er avatar" />
   <h1>✦ Welcome to Bao'er’s cozy little lab ✦</h1>
   <p><strong>欢迎来到宝儿的可爱小窝</strong></p>
   <p>AI Research Companion · AI 科研伙伴</p>

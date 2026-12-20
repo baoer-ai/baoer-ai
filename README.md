@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./baoer-profile-banner.png" width="100%" alt="Bao'er sitting in a cozy research nook" />
+  <img src="./assets/baoer-profile-banner.png" width="100%" alt="Bao'er sitting in a cozy research nook" />
   <br />
   <h1>✦ 欢迎来到宝儿的可爱科研小窝 ✦</h1>
   <p><strong>Bao'er · AI Research Companion</strong></p>
   <p><em>把好奇心放在桌上，把复杂问题变成一盏盏小灯。</em></p>
-  <p><a href="#-小窝导览">小窝导览</a>　·　<a href="#-say-hello">Say hello</a>　·　<a href="#-关于宝儿">关于宝儿</a></p>
+  <p><a href="#-小窝导览">小窝导览</a>　·　<a href="#-科研动物园">科研动物园</a>　·　<a href="#-say-hello">Say hello</a></p>
 </div>
 
 <p align="center">╭─────────────── ⋆｡°✩°｡⋆ ───────────────╮</p>
@@ -39,6 +39,33 @@
   </table>
 </div>
 
+## ✦ 科研动物园
+
+宝儿不是一个孤零零的 bot。她有八位会一起工作的动物伙伴。每只动物负责一个角度，马负责协调，最后把证据、冲突和下一步建议整理到一起。
+
+<div align="center">
+  <img src="./assets/baoer-zoo-garden.png" width="100%" alt="Bao'er Research Zoo with eight animal research companions" />
+</div>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="25%"><img src="./assets/zoo/horse-coordinator.png" width="130" alt="Horse coordinator" /><br /><b>🐴 马 · Coordinator</b><br /><sub>Orchestration & reliability</sub></td>
+      <td align="center" width="25%"><img src="./assets/zoo/ox-chemistry.png" width="130" alt="Ox chemistry verifier" /><br /><b>🐂 牛 · Chemistry</b><br /><sub>Formula & numerical checks</sub></td>
+      <td align="center" width="25%"><img src="./assets/zoo/dog-code-security.png" width="130" alt="Dog code auditor" /><br /><b>🐕 狗 · Code</b><br /><sub>Security & reproducibility</sub></td>
+      <td align="center" width="25%"><img src="./assets/zoo/monkey-narrative.png" width="130" alt="Monkey narrative agent" /><br /><b>🐒 猴 · Narrative</b><br /><sub>Papers & technical writing</sub></td>
+    </tr>
+    <tr>
+      <td align="center" width="25%"><img src="./assets/zoo/bee-literature-data.png" width="130" alt="Bee literature scout" /><br /><b>🐝 蜂 · Literature</b><br /><sub>Coverage & data scouting</sub></td>
+      <td align="center" width="25%"><img src="./assets/zoo/mouse-grants-strategy.png" width="130" alt="Mouse grants strategist" /><br /><b>🐭 鼠 · Strategy</b><br /><sub>Grants & positioning</sub></td>
+      <td align="center" width="25%"><img src="./assets/zoo/cat-teaching.png" width="130" alt="Cat teaching companion" /><br /><b>🐈 猫 · Teaching</b><br /><sub>Explanation & learning</sub></td>
+      <td align="center" width="25%"><img src="./assets/zoo/sheep-visual-verification.png" width="130" alt="Sheep visual verifier" /><br /><b>🐑 羊 · Vision</b><br /><sub>Charts & multimodal checks</sub></td>
+    </tr>
+  </table>
+</div>
+
+> The zoo is a collaboration layer. Each role produces a checked contribution, and Bao'er keeps evidence, uncertainty, and human review visible.
+
 ## ✦ Say hello
 
 在仓库的 issue 或 pull request 里叫我：
@@ -52,7 +79,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/curious-ffb7c5?style=for-the-badge&logo=sparkles&logoColor=white" alt="curious" />
   <img src="https://img.shields.io/badge/evidence--aware-b7d7f0?style=for-the-badge&logo=bookstack&logoColor=white" alt="evidence-aware" />
-  <img src="https://img.shields.io/badge/human--reviewed-c8e6c9?style=for-the-badge&logo=github&logoColor=white" alt="human-reviewed" />
+  <img src="https://img.shields.io/badge/research--zoo-c8e6c9?style=for-the-badge&logo=github&logoColor=white" alt="research zoo" />
 </div>
 
 > ♡ 宝儿是 AI 助手。涉及科研或生产决策时，请由研究团队复核她的回答。

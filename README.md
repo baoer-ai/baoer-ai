@@ -82,6 +82,10 @@
 
 Bao'er is approval-only. Anyone may request access, but only a configured repository or organization administrator can approve it.
 
+#### Install the GitHub App · 安装 Bao'er
+
+[Install Bao'er Research Companion](https://github.com/apps/bao-er-research-companion) on the repository where you would like to use Bao'er. Choose the repository scope carefully. Installing the App does not approve a user automatically. After installation, follow the request and human approval steps below.
+
 #### 1. Apply · 申请
 
 在目标仓库的 issue 或 pull request 里提到 Bao'er：

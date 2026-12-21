@@ -80,13 +80,39 @@
 
 ### ✦ Access
 
-Bao'er is approval-only. If you would like to use her in a repository, ask in an issue or pull request:
+Bao'er is approval-only. Anyone may request access, but only a configured repository or organization administrator can approve it.
+
+#### 1. Apply · 申请
+
+在目标仓库的 issue 或 pull request 里提到 Bao'er：
 
 ```text
 @baoer-ai request access
 ```
 
-An administrator reviews the request before Bao'er responds to research questions. Approved access can later be revoked by an administrator. Bao'er does not keep a private memory of users or repositories, and each request is evaluated from its current GitHub context.
+Bao'er creates an access-request record with the `baoer-access-request` label. The request remains pending until a human administrator reviews it.
+
+#### 2. Human approval · 人工批准
+
+管理员确认申请人和所需范围后，在同一个 issue 或 pull request 里执行：
+
+```text
+@baoer-ai approve @github-username
+```
+
+Bao'er adds the `baoer-approved` label to the access record and confirms the decision. This is an approval of Bao'er usage, not an automatic change to repository ownership or GitHub permissions.
+
+#### 3. Revoke · 撤销
+
+管理员可以随时撤销 Bao'er 使用权：
+
+```text
+@baoer-ai revoke @github-username
+```
+
+Bao'er removes the `baoer-approved` label and confirms the revocation. A repository or organization administrator should separately remove any broader GitHub repository access when needed.
+
+The workflow is stateless with respect to private user memory. Each request is checked against its current GitHub issue, repository, installation, and approval labels.
 
 <div align="center">
   <img src="https://img.shields.io/badge/curious-ffb7c5?style=for-the-badge&logo=sparkles&logoColor=white" alt="curious" />

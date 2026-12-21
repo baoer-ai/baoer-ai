@@ -78,6 +78,16 @@
 @baoer-ai plan the next experiment
 ```
 
+### ✦ Access
+
+Bao'er is approval-only. If you would like to use her in a repository, ask in an issue or pull request:
+
+```text
+@baoer-ai request access
+```
+
+An administrator reviews the request before Bao'er responds to research questions. Approved access can later be revoked by an administrator. Bao'er does not keep a private memory of users or repositories, and each request is evaluated from its current GitHub context.
+
 <div align="center">
   <img src="https://img.shields.io/badge/curious-ffb7c5?style=for-the-badge&logo=sparkles&logoColor=white" alt="curious" />
   <img src="https://img.shields.io/badge/evidence--aware-b7d7f0?style=for-the-badge&logo=bookstack&logoColor=white" alt="evidence-aware" />
